@@ -10,9 +10,11 @@ public class Main {
         double price = 250.60;
         int totalCopies = 20;
         boolean isAvailable = true;
-        int daysBorrowed = 14;
+        int daysBorrowed = 20;
         boolean overdue = isOverdue(daysBorrowed);
         System.out.println("Is book overdue " + overdue);
+        int fine = calculateFine(daysBorrowed);
+        System.out.println("Fine is = " + fine);
         System.out.println("Hello World!");
         var date = new Date();
         System.out.println(date);
@@ -26,5 +28,14 @@ public class Main {
         } else {
             return false;
         }
+    }
+
+    static int calculateFine(int daysBorrowed){
+        if(daysBorrowed <= 14){
+            return 0;
+        } else {
+            return (daysBorrowed-14)*5;
+        }
+
     }
 }
