@@ -13,6 +13,7 @@ public class Main {
         System.out.println("Hello World!");
         var date = new Date();
         System.out.println(date);
+        System.out.println(title + "By " + author + " Price = " + price + " Total Copies " + totalCopies + " Available = " + isAvailable );
 
     }
 }
