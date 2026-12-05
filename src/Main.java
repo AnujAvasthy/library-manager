@@ -10,7 +10,7 @@ public class Main {
         double price = 250.60;
         int totalCopies = 20;
         boolean isAvailable = true;
-        int daysBorrowed = 15;
+        int daysBorrowed = 14;
         boolean overdue = isOverdue(daysBorrowed);
         System.out.println("Is book overdue " + overdue);
         System.out.println("Hello World!");
